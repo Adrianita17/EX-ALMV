@@ -1,27 +1,36 @@
 <!DOCTYPE html>
-<html lang="es">
+<html>
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pixel-Bot Run</title>
-    <link rel="stylesheet" href="css/main.css">
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Example - Mis tareas pendientes</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" media="screen" href="css/main.css">
 </head>
 
 <body>
-    <div id="juego-contenedor">
-        <div id="nickname">Jugador: --</div>
-        <div id="nivel">Nivel: 1</div>
+    <section class="main">
+        <h1>Examen - Mis tareas pendientes</h1>
+        <button id="btn-agregar-tarea">
+            Agregar tareas
+        </button>
 
-        <div id="pixel-bot"></div>
-        <div id="suelo"></div>
+        <section id="pendientes" class="bloque-lista">
+            <h2>Pendientes (3)</h2>
+            <ul class="lista-simple">
+                <li>Comprar pan - Prioridad:alta</li>
+                <li>Lavar la ropa - Prioridad:baja</li>
+                <li>Hola - Prioridad:baja</li>
+            </ul>
+        </section>
 
-        <div id="mensaje-juego">
-            Presiona ESPACIO para empezar
-        </div>
-
-        <div id="puntuacion">Puntuación: 0</div>
-    </div>
+        <section id="realizadas" class="bloque-lista">
+            <h2>Realizadas (0)</h2>
+            <ul class="lista-simple">
+            </ul>
+        </section>
+    </section>
 
     <script src="js/main.js"></script>
 </body>
